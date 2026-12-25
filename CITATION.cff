@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use PC-HMM, please cite the accompanying manuscript and identify the software version."
+type: software
+title: "PC-HMM"
+version: "0.8.0"
+license: BSD-3-Clause
+authors:
+  - name: "PC-HMM Contributors"
+preferred-citation:
+  type: unpublished
+  title: "Partial-Consensus Hierarchical Hidden Markov Models for Short and Incomplete Multi-Source Time Series"
+  authors:
+    - family-names: "Lan"
+      given-names: "Hui"
+    - family-names: "Hsiao"
+      given-names: "Janet H."
+    - family-names: "Chan"
+      given-names: "Antoni B."
+  status: submitted
+  notes: "Manuscript under revision."

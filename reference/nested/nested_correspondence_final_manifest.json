@@ -1,0 +1,42 @@
+{
+  "protocol_id": "apc-hmm-nested-correspondence-v1-20260908",
+  "created_utc": "2026-09-16T12:29:22.628935+00:00",
+  "formal_status": "PASS",
+  "cross_model_raw_elbo_ranking": false,
+  "artifacts": [
+    {
+      "path": "results/nested_correspondence_replications.csv",
+      "bytes": 9184322,
+      "sha256": "c6cce69b5da8ce436b5363ca3b52f280bdfc4903d1a8ad76bf6ece980d0c3886"
+    },
+    {
+      "path": "results/nested_correspondence_summary.csv",
+      "bytes": 5912,
+      "sha256": "d8f0bc90058f283bd0219ccbc2e9b301ed3c219bf71713c7d289341babc71d85"
+    },
+    {
+      "path": "results/nested_correspondence_paired_contrasts.csv",
+      "bytes": 16166,
+      "sha256": "7e59e558e97ef8dc2abe7d5fa32ed52bc81ebea4e7d2d96639df778ac6151b9e"
+    },
+    {
+      "path": "results/nested_truth_replications.csv",
+      "bytes": 11597918,
+      "sha256": "ec9e5306ddf8f2c396f892cf4ebaafd3c984320ebe6705e18654b738d72ff2f9"
+    },
+    {
+      "path": "results/nested_truth_summary.csv",
+      "bytes": 7466,
+      "sha256": "374ad2c7d9f6867d6a66f9c53434862ca2acce22c29ae00b88538985183f17b0"
+    },
+    {
+      "path": "results/nested_truth_paired_contrasts.csv",
+      "bytes": 20086,
+      "sha256": "b1342d6ed6fc6386c1d5b27e0a267758c6cfe67b32f0a9b9fa6db3bd9f7a09b4"
+    }
+  ],
+  "unused_loaded_row_counts": {
+    "existing_replications": 3600,
+    "truth_replications": 4800
+  }
+}

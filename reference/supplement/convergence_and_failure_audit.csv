@@ -1,0 +1,7 @@
+phase,arm,planned,valid,failed,criterion_met,valid_without_criterion,valid_at_150_without_criterion,reused,new_attempts
+mnar,mcar,30,30,0,30,0,0,0,30
+mnar,mnar_moderate,30,30,0,30,0,0,0,30
+mnar,mnar_strong,30,30,0,30,0,0,0,30
+prior,kappa8,20,20,0,19,1,1,3,17
+prior,kappa2,20,20,0,20,0,0,0,20
+prior,kappa32,20,20,0,20,0,0,0,20

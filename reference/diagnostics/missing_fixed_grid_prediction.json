@@ -1,0 +1,436 @@
+{
+  "endpoint": "Parent-HMM mixture LPD on the identical independent complete test grid. No child posterior or parameter uncertainty integration.",
+  "weights": "sum_g q(G_i=g) E_q[C_s,g,k]",
+  "extra_model_fits": 0,
+  "scoring_source_sha256": "555ff9211fc0c414d50bb176ec9179ddd5798c98d48d1532a25bf10af156c812",
+  "scores": [
+    {
+      "task_id": "missing__mcar20__001",
+      "name": "mcar20",
+      "rep": 1,
+      "full_grid_parent_lpd": -2.8885968190576006,
+      "test_data_checksum": "900337d0e14cf8818acf351a0dffc04a22064559ee7f5f2a033bbde0fd782161",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar20__002",
+      "name": "mcar20",
+      "rep": 2,
+      "full_grid_parent_lpd": -2.8456521725495576,
+      "test_data_checksum": "efbc81f9ea60f6ba3ddf548b2f3ba01aab1b0116125b6c73b3f8bc32b2d09709",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar20__003",
+      "name": "mcar20",
+      "rep": 3,
+      "full_grid_parent_lpd": -2.8848616090311285,
+      "test_data_checksum": "3c5b16c2ce287c97b7f023e9a05673485d5b701b740d60533f3720addceeb586",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar20__004",
+      "name": "mcar20",
+      "rep": 4,
+      "full_grid_parent_lpd": -2.7991541720364923,
+      "test_data_checksum": "1a66a4ccb6c4c71a6f1af6fa38a45a3e8f6b4bd5cd19a3d9aa7ceabd45fa1fc4",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar20__005",
+      "name": "mcar20",
+      "rep": 5,
+      "full_grid_parent_lpd": -2.9098428194097585,
+      "test_data_checksum": "24ffe83939a40dd102f91b4f3e57230deb003066a74aeba3f8591c8a8f4eb4a9",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar20__006",
+      "name": "mcar20",
+      "rep": 6,
+      "full_grid_parent_lpd": -2.850619986363245,
+      "test_data_checksum": "38ffa4f7cd5b42cd53fbcbc701b9d4000f3d32e94d599d46ced43a770e4c97f1",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar20__007",
+      "name": "mcar20",
+      "rep": 7,
+      "full_grid_parent_lpd": -2.867083792898279,
+      "test_data_checksum": "2063e2cf8db341bf3c2c0b4c3b8f165dbd15bfd414b0a89a2d26f53b3493bb51",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar20__008",
+      "name": "mcar20",
+      "rep": 8,
+      "full_grid_parent_lpd": -2.8295830051491557,
+      "test_data_checksum": "d599484514e1ed2d77fdca38de473a7c39c844277770e82924c34de8777ad9f6",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar20__009",
+      "name": "mcar20",
+      "rep": 9,
+      "full_grid_parent_lpd": -2.912883812714183,
+      "test_data_checksum": "22dc8d98cbb68453e426c6c89912459dbe111d8b2fc9a2a322c15e4a5497081b",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar20__010",
+      "name": "mcar20",
+      "rep": 10,
+      "full_grid_parent_lpd": -2.80820196940277,
+      "test_data_checksum": "2b2fc0b4c14335efd5cf5a98bf42092a90d4a8d09adeed0354bd26e2d58fca52",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar40__001",
+      "name": "mcar40",
+      "rep": 1,
+      "full_grid_parent_lpd": -2.9124584247360477,
+      "test_data_checksum": "900337d0e14cf8818acf351a0dffc04a22064559ee7f5f2a033bbde0fd782161",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar40__002",
+      "name": "mcar40",
+      "rep": 2,
+      "full_grid_parent_lpd": -2.860363308212234,
+      "test_data_checksum": "efbc81f9ea60f6ba3ddf548b2f3ba01aab1b0116125b6c73b3f8bc32b2d09709",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar40__003",
+      "name": "mcar40",
+      "rep": 3,
+      "full_grid_parent_lpd": -2.906702075927207,
+      "test_data_checksum": "3c5b16c2ce287c97b7f023e9a05673485d5b701b740d60533f3720addceeb586",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar40__004",
+      "name": "mcar40",
+      "rep": 4,
+      "full_grid_parent_lpd": -2.8239919082944307,
+      "test_data_checksum": "1a66a4ccb6c4c71a6f1af6fa38a45a3e8f6b4bd5cd19a3d9aa7ceabd45fa1fc4",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar40__005",
+      "name": "mcar40",
+      "rep": 5,
+      "full_grid_parent_lpd": -2.9302194229101812,
+      "test_data_checksum": "24ffe83939a40dd102f91b4f3e57230deb003066a74aeba3f8591c8a8f4eb4a9",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar40__006",
+      "name": "mcar40",
+      "rep": 6,
+      "full_grid_parent_lpd": -2.8736100775863798,
+      "test_data_checksum": "38ffa4f7cd5b42cd53fbcbc701b9d4000f3d32e94d599d46ced43a770e4c97f1",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar40__007",
+      "name": "mcar40",
+      "rep": 7,
+      "full_grid_parent_lpd": -2.894300133140365,
+      "test_data_checksum": "2063e2cf8db341bf3c2c0b4c3b8f165dbd15bfd414b0a89a2d26f53b3493bb51",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar40__008",
+      "name": "mcar40",
+      "rep": 8,
+      "full_grid_parent_lpd": -2.851315083244139,
+      "test_data_checksum": "d599484514e1ed2d77fdca38de473a7c39c844277770e82924c34de8777ad9f6",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar40__009",
+      "name": "mcar40",
+      "rep": 9,
+      "full_grid_parent_lpd": -2.9437833104776177,
+      "test_data_checksum": "22dc8d98cbb68453e426c6c89912459dbe111d8b2fc9a2a322c15e4a5497081b",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mcar40__010",
+      "name": "mcar40",
+      "rep": 10,
+      "full_grid_parent_lpd": -2.8180160272739774,
+      "test_data_checksum": "2b2fc0b4c14335efd5cf5a98bf42092a90d4a8d09adeed0354bd26e2d58fca52",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mnar40__001",
+      "name": "mnar40",
+      "rep": 1,
+      "full_grid_parent_lpd": -2.9320816385824964,
+      "test_data_checksum": "900337d0e14cf8818acf351a0dffc04a22064559ee7f5f2a033bbde0fd782161",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mnar40__002",
+      "name": "mnar40",
+      "rep": 2,
+      "full_grid_parent_lpd": -3.0585091177068993,
+      "test_data_checksum": "efbc81f9ea60f6ba3ddf548b2f3ba01aab1b0116125b6c73b3f8bc32b2d09709",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mnar40__003",
+      "name": "mnar40",
+      "rep": 3,
+      "full_grid_parent_lpd": -2.9848765453516717,
+      "test_data_checksum": "3c5b16c2ce287c97b7f023e9a05673485d5b701b740d60533f3720addceeb586",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mnar40__004",
+      "name": "mnar40",
+      "rep": 4,
+      "full_grid_parent_lpd": -2.8298119419334418,
+      "test_data_checksum": "1a66a4ccb6c4c71a6f1af6fa38a45a3e8f6b4bd5cd19a3d9aa7ceabd45fa1fc4",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mnar40__005",
+      "name": "mnar40",
+      "rep": 5,
+      "full_grid_parent_lpd": -2.9615261053634088,
+      "test_data_checksum": "24ffe83939a40dd102f91b4f3e57230deb003066a74aeba3f8591c8a8f4eb4a9",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mnar40__006",
+      "name": "mnar40",
+      "rep": 6,
+      "full_grid_parent_lpd": -2.885372527815905,
+      "test_data_checksum": "38ffa4f7cd5b42cd53fbcbc701b9d4000f3d32e94d599d46ced43a770e4c97f1",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mnar40__007",
+      "name": "mnar40",
+      "rep": 7,
+      "full_grid_parent_lpd": -2.985050806215291,
+      "test_data_checksum": "2063e2cf8db341bf3c2c0b4c3b8f165dbd15bfd414b0a89a2d26f53b3493bb51",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mnar40__008",
+      "name": "mnar40",
+      "rep": 8,
+      "full_grid_parent_lpd": -2.8776975218026726,
+      "test_data_checksum": "d599484514e1ed2d77fdca38de473a7c39c844277770e82924c34de8777ad9f6",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mnar40__009",
+      "name": "mnar40",
+      "rep": 9,
+      "full_grid_parent_lpd": -2.947191496038288,
+      "test_data_checksum": "22dc8d98cbb68453e426c6c89912459dbe111d8b2fc9a2a322c15e4a5497081b",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__mnar40__010",
+      "name": "mnar40",
+      "rep": 10,
+      "full_grid_parent_lpd": -2.8370130330928425,
+      "test_data_checksum": "2b2fc0b4c14335efd5cf5a98bf42092a90d4a8d09adeed0354bd26e2d58fca52",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__source40__001",
+      "name": "source40",
+      "rep": 1,
+      "full_grid_parent_lpd": -2.9375894818679478,
+      "test_data_checksum": "900337d0e14cf8818acf351a0dffc04a22064559ee7f5f2a033bbde0fd782161",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__source40__002",
+      "name": "source40",
+      "rep": 2,
+      "full_grid_parent_lpd": -2.8942626874003095,
+      "test_data_checksum": "efbc81f9ea60f6ba3ddf548b2f3ba01aab1b0116125b6c73b3f8bc32b2d09709",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__source40__003",
+      "name": "source40",
+      "rep": 3,
+      "full_grid_parent_lpd": -2.9059741700675756,
+      "test_data_checksum": "3c5b16c2ce287c97b7f023e9a05673485d5b701b740d60533f3720addceeb586",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__source40__004",
+      "name": "source40",
+      "rep": 4,
+      "full_grid_parent_lpd": -2.871664162132742,
+      "test_data_checksum": "1a66a4ccb6c4c71a6f1af6fa38a45a3e8f6b4bd5cd19a3d9aa7ceabd45fa1fc4",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__source40__005",
+      "name": "source40",
+      "rep": 5,
+      "full_grid_parent_lpd": -2.935686662827949,
+      "test_data_checksum": "24ffe83939a40dd102f91b4f3e57230deb003066a74aeba3f8591c8a8f4eb4a9",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__source40__006",
+      "name": "source40",
+      "rep": 6,
+      "full_grid_parent_lpd": -3.090572706066787,
+      "test_data_checksum": "38ffa4f7cd5b42cd53fbcbc701b9d4000f3d32e94d599d46ced43a770e4c97f1",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__source40__007",
+      "name": "source40",
+      "rep": 7,
+      "full_grid_parent_lpd": -2.902085663412942,
+      "test_data_checksum": "2063e2cf8db341bf3c2c0b4c3b8f165dbd15bfd414b0a89a2d26f53b3493bb51",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__source40__008",
+      "name": "source40",
+      "rep": 8,
+      "full_grid_parent_lpd": -2.8611665145359146,
+      "test_data_checksum": "d599484514e1ed2d77fdca38de473a7c39c844277770e82924c34de8777ad9f6",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__source40__009",
+      "name": "source40",
+      "rep": 9,
+      "full_grid_parent_lpd": -2.943406082174494,
+      "test_data_checksum": "22dc8d98cbb68453e426c6c89912459dbe111d8b2fc9a2a322c15e4a5497081b",
+      "test_observations": 6432,
+      "test_cells": 288
+    },
+    {
+      "task_id": "missing__source40__010",
+      "name": "source40",
+      "rep": 10,
+      "full_grid_parent_lpd": -2.8409927811617552,
+      "test_data_checksum": "2b2fc0b4c14335efd5cf5a98bf42092a90d4a8d09adeed0354bd26e2d58fca52",
+      "test_observations": 6432,
+      "test_cells": 288
+    }
+  ],
+  "paired_mask_contrasts": [
+    {
+      "comparison": "mcar40 minus mcar20",
+      "metric": "global_ari",
+      "n": 10,
+      "delta_mean": -0.12497365978685833,
+      "mcse": 0.04631400788593224,
+      "ci95": [
+        -0.2112082871459399,
+        -0.041602716030680296
+      ]
+    },
+    {
+      "comparison": "mcar40 minus mcar20",
+      "metric": "full_grid_parent_lpd",
+      "n": 10,
+      "delta_mean": -0.0218279613190409,
+      "mcse": 0.0018943520567271084,
+      "ci95": [
+        -0.025195848114973274,
+        -0.018149863274224586
+      ]
+    },
+    {
+      "comparison": "source40 minus mcar40",
+      "metric": "global_ari",
+      "n": 10,
+      "delta_mean": -0.1485307613767864,
+      "mcse": 0.02692512219721946,
+      "ci95": [
+        -0.19636727369695955,
+        -0.09776617038694028
+      ]
+    },
+    {
+      "comparison": "source40 minus mcar40",
+      "metric": "full_grid_parent_lpd",
+      "n": 10,
+      "delta_mean": -0.03686411398458374,
+      "mcse": 0.020616254144664184,
+      "ci95": [
+        -0.0804242759635115,
+        -0.009665931850876927
+      ]
+    },
+    {
+      "comparison": "mnar40 minus mcar40",
+      "metric": "global_ari",
+      "n": 10,
+      "delta_mean": -0.09665536225861929,
+      "mcse": 0.04507364594091301,
+      "ci95": [
+        -0.1704182206176967,
+        -0.004485728062531945
+      ]
+    },
+    {
+      "comparison": "mnar40 minus mcar40",
+      "metric": "full_grid_parent_lpd",
+      "n": 10,
+      "delta_mean": -0.04843709621003378,
+      "mcse": 0.019076778553777818,
+      "ci95": [
+        -0.08869590884554034,
+        -0.018841093757169025
+      ]
+    }
+  ]
+}

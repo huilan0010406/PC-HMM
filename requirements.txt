@@ -1,0 +1,2 @@
+# CPython 3.12 environment for the verification commands
+numpy==2.3.5

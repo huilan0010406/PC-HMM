@@ -1,0 +1,6 @@
+# Install alongside requirements.txt for plots and the authorized eye workflow.
+# MATLAB, the EMHMM toolbox and native compatibility files are separate.
+matplotlib>=3.8
+pandas>=2.2
+openpyxl>=3.1
+scipy>=1.11

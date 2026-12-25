@@ -1,0 +1,982 @@
+[
+  {
+    "task_id": "quality__restart0__001",
+    "reference": {
+      "study": "existing",
+      "scenario": "systematic_heterogeneity",
+      "rep": "1",
+      "seed": "62010001",
+      "model": "M3",
+      "data_checksum": "d7dbd56e44f72c435a5044e5e8b2a24bce2deaabbb5f06b476fd819f788f3bb6"
+    },
+    "metrics": {
+      "global_ari": 0.6311251759839527,
+      "source_ari": 0.7913402504675264,
+      "converged": true,
+      "iterations": 52,
+      "test_pll": -2.6958183905833817,
+      "c_mae": 0.10287372985161725,
+      "source_sskl": 1.3164276215518487
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.6311251759839527,
+      "source_ari": 0.7913402504675264,
+      "converged": true,
+      "iterations": 52,
+      "test_pll": -2.6958763912538166,
+      "c_mae": 0.10290908505876989,
+      "source_sskl": 1.3164276215518487
+    },
+    "finalization": {
+      "sweeps": 5,
+      "allocation_residual": 9.964273551332781e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 0.0013842609867038558,
+      "max_qZ_change": 0.005470019604166598,
+      "max_C_change": 0.0002661361630164616,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": true,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": 6.483702463810914e-14,
+      "c_mae": 7.0915495697931874e-15
+    }
+  },
+  {
+    "task_id": "quality__restart0__002",
+    "reference": {
+      "study": "existing",
+      "scenario": "systematic_heterogeneity",
+      "rep": "2",
+      "seed": "62010002",
+      "model": "M3",
+      "data_checksum": "18c3715cf761672d04d0b0e545c8e04c06037a97f7f275e83891e023d6d7f1d8"
+    },
+    "metrics": {
+      "global_ari": 0.7627029200381968,
+      "source_ari": 0.9697228682366706,
+      "converged": true,
+      "iterations": 76,
+      "test_pll": -2.675479998086888,
+      "c_mae": 0.0680836128471429,
+      "source_sskl": 0.8779617803732122
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.7627029200381968,
+      "source_ari": 0.9697228682366706,
+      "converged": true,
+      "iterations": 76,
+      "test_pll": -2.6754466250473388,
+      "c_mae": 0.0680895084431241,
+      "source_sskl": 0.8779617803732122
+    },
+    "finalization": {
+      "sweeps": 4,
+      "allocation_residual": 6.378015471819598e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 0.0005574935423112715,
+      "max_qZ_change": 0.0036815089998128436,
+      "max_C_change": 0.00015332015509350594,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": true,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": 4.973799150320701e-14,
+      "c_mae": 4.5102810375396984e-15
+    }
+  },
+  {
+    "task_id": "quality__restart0__003",
+    "reference": {
+      "study": "existing",
+      "scenario": "systematic_heterogeneity",
+      "rep": "3",
+      "seed": "62010003",
+      "model": "M3",
+      "data_checksum": "4563d3a1c90d617d1316b188e9f935927c681c8a3aa39cc9f112597ff5324057"
+    },
+    "metrics": {
+      "global_ari": 0.8404654607534238,
+      "source_ari": 0.9771023488254433,
+      "converged": true,
+      "iterations": 53,
+      "test_pll": -2.746097109415456,
+      "c_mae": 0.07006037888471733,
+      "source_sskl": 0.7416889255429665
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.8404654607534238,
+      "source_ari": 0.9771023488254433,
+      "converged": true,
+      "iterations": 53,
+      "test_pll": -2.7460771801374735,
+      "c_mae": 0.07006448256494549,
+      "source_sskl": 0.7416889255429665
+    },
+    "finalization": {
+      "sweeps": 2,
+      "allocation_residual": 7.545473388748114e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 7.589897659426859e-05,
+      "max_qZ_change": 0.0015651468483970088,
+      "max_C_change": 6.530981134622582e-05,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": true,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": -3.9968028886505635e-15,
+      "c_mae": -7.494005416219807e-16
+    }
+  },
+  {
+    "task_id": "quality__restart0__004",
+    "reference": {
+      "study": "existing",
+      "scenario": "systematic_heterogeneity",
+      "rep": "4",
+      "seed": "62010004",
+      "model": "M3",
+      "data_checksum": "baf8d7a37c9ce8567fd749ced2150f90c73a36ea1fff35dc7bc708959cefd44c"
+    },
+    "metrics": {
+      "global_ari": 0.6237079172565873,
+      "source_ari": 0.9487499174499978,
+      "converged": true,
+      "iterations": 62,
+      "test_pll": -2.6403022312787754,
+      "c_mae": 0.07517468583779835,
+      "source_sskl": 0.44550716724129474
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.6237079172565873,
+      "source_ari": 0.9487499174499978,
+      "converged": true,
+      "iterations": 62,
+      "test_pll": -2.6402838434815123,
+      "c_mae": 0.07517492772671991,
+      "source_sskl": 0.44550716724129474
+    },
+    "finalization": {
+      "sweeps": 2,
+      "allocation_residual": 9.538740159031889e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 0.0005324656705548714,
+      "max_qZ_change": 0.0006703447216680758,
+      "max_C_change": 3.294714966284307e-05,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": true,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": -1.7763568394002505e-15,
+      "c_mae": -8.326672684688674e-17
+    }
+  },
+  {
+    "task_id": "quality__restart0__005",
+    "reference": {
+      "study": "existing",
+      "scenario": "systematic_heterogeneity",
+      "rep": "5",
+      "seed": "62010005",
+      "model": "M3",
+      "data_checksum": "cb9fd29c9e18237f41d2b7c30b52b3ad9c8f74386af5822976373d2e16be4163"
+    },
+    "metrics": {
+      "global_ari": 0.8383786299095745,
+      "source_ari": 1.0,
+      "converged": true,
+      "iterations": 51,
+      "test_pll": -2.7177942939938986,
+      "c_mae": 0.0498527257411816,
+      "source_sskl": 0.5680080335947045
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.8383786299095745,
+      "source_ari": 1.0,
+      "converged": true,
+      "iterations": 51,
+      "test_pll": -2.717756727005192,
+      "c_mae": 0.049854597157491375,
+      "source_sskl": 0.5680080335947045
+    },
+    "finalization": {
+      "sweeps": 2,
+      "allocation_residual": 8.4077332730359e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 8.49359906551217e-05,
+      "max_qZ_change": 0.0008962257852119793,
+      "max_C_change": 3.570993795576349e-05,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": true,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": 2.1316282072803006e-14,
+      "c_mae": -2.0122792321330962e-16
+    }
+  },
+  {
+    "task_id": "quality__restart0__006",
+    "reference": {
+      "study": "existing",
+      "scenario": "high_consensus",
+      "rep": "146",
+      "seed": "62000146",
+      "model": "M3",
+      "data_checksum": "a336e60b3bbe101c47e95d8288532fbf184aeff773e936cccc8c614f985d7eb1"
+    },
+    "metrics": {
+      "global_ari": 0.8369004431166288,
+      "source_ari": 0.9690800024376586,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.804791088808698,
+      "c_mae": 0.05359211278431429,
+      "source_sskl": 0.28016786560036083
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.8369004431166288,
+      "source_ari": 0.9690800024376586,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.804693179136256,
+      "c_mae": 0.05359220952026643,
+      "source_sskl": 0.28016786560036083
+    },
+    "finalization": {
+      "sweeps": 1,
+      "allocation_residual": 4.4691234862948015e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 3.9454979817499236e-05,
+      "max_qZ_change": 4.4691234862948015e-05,
+      "max_C_change": 1.8026868171261423e-06,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": false,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": 4.085620730620576e-14,
+      "c_mae": 1.5265566588595902e-15
+    }
+  },
+  {
+    "task_id": "quality__restart0__007",
+    "reference": {
+      "study": "existing",
+      "scenario": "systematic_heterogeneity",
+      "rep": "17",
+      "seed": "62010017",
+      "model": "M3",
+      "data_checksum": "eb43c0dc2acea5b7871fbb449d0d30c0c8209ab82c81ff7e1955deb42f7dbf07"
+    },
+    "metrics": {
+      "global_ari": 0.550682802264905,
+      "source_ari": 0.8614240908577839,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.8915469856193963,
+      "c_mae": 0.1104707225432217,
+      "source_sskl": 0.6191451465877497
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.550682802264905,
+      "source_ari": 0.8614240908577839,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.8915188999912202,
+      "c_mae": 0.11047436782594248,
+      "source_sskl": 0.6191451465877497
+    },
+    "finalization": {
+      "sweeps": 2,
+      "allocation_residual": 7.65455546929833e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 0.0003208123845920424,
+      "max_qZ_change": 0.00047338527185913915,
+      "max_C_change": 3.4768739307522445e-05,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": false,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": 2.8066438062523957e-13,
+      "c_mae": 7.412126468153701e-14
+    }
+  },
+  {
+    "task_id": "quality__restart0__008",
+    "reference": {
+      "study": "existing",
+      "scenario": "unequal_length_missing",
+      "rep": "193",
+      "seed": "62020193",
+      "model": "M3",
+      "data_checksum": "373301ec7b8a81676a2c1f76909c48f43ded8f3e5554bec55a033e12d37cb5ac"
+    },
+    "metrics": {
+      "global_ari": 0.5080625963188954,
+      "source_ari": 0.924438766788588,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -3.009353072564648,
+      "c_mae": 0.08427874321551422,
+      "source_sskl": 0.8755423634756796
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.5080625963188954,
+      "source_ari": 0.924438766788588,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -3.009254189605803,
+      "c_mae": 0.08427809926986457,
+      "source_sskl": 0.8755423634756796
+    },
+    "finalization": {
+      "sweeps": 2,
+      "allocation_residual": 2.535128468639236e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 9.670283701279647e-05,
+      "max_qZ_change": 0.00043108136139746733,
+      "max_C_change": 1.8129019494272924e-05,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": false,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": 3.730349362740526e-13,
+      "c_mae": -1.339206523454095e-14
+    }
+  },
+  {
+    "task_id": "quality__restart0__009",
+    "reference": {
+      "study": "truth",
+      "scenario": "T0",
+      "rep": "18",
+      "seed": "64000018",
+      "model": "M3",
+      "data_checksum": "4bfe9d265630c585781806bbfc5a0f7e9c92f1b1a53616061528bf8305d03d3e"
+    },
+    "metrics": {
+      "global_ari": 1.0,
+      "source_ari": 0.8811089059786653,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.8064021487565207,
+      "c_mae": 0.08336883644374979,
+      "source_sskl": 16.63569400029685
+    },
+    "refreshed_metrics": {
+      "global_ari": 1.0,
+      "source_ari": 0.8811089059786653,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.806380862993858,
+      "c_mae": 0.08336883265095446,
+      "source_sskl": 16.63569400029685
+    },
+    "finalization": {
+      "sweeps": 2,
+      "allocation_residual": 4.1483433534939e-06,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 2.3652358183134936e-08,
+      "max_qZ_change": 0.0002298618700276034,
+      "max_C_change": 8.211848278455447e-06,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": false,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": -5.062616992290714e-14,
+      "c_mae": 1.3877787807814457e-17
+    }
+  },
+  {
+    "task_id": "quality__restart0__010",
+    "reference": {
+      "study": "truth",
+      "scenario": "T0",
+      "rep": "142",
+      "seed": "64000142",
+      "model": "M3",
+      "data_checksum": "bedbc6bcb03d8732197f15e7aa3807901b61ffe768381f0204b22d8a20784eb4"
+    },
+    "metrics": {
+      "global_ari": 1.0,
+      "source_ari": 0.9790160099606353,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.813202651144018,
+      "c_mae": 0.027769892719226627,
+      "source_sskl": 1.3279529213981114
+    },
+    "refreshed_metrics": {
+      "global_ari": 1.0,
+      "source_ari": 0.9790160099606353,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.8131686483598326,
+      "c_mae": 0.027770195499914045,
+      "source_sskl": 1.3279529213981114
+    },
+    "finalization": {
+      "sweeps": 2,
+      "allocation_residual": 1.4457286522773227e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 3.898289721027126e-07,
+      "max_qZ_change": 0.0001349054102574021,
+      "max_C_change": 4.919440292905364e-06,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": false,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": -3.552713678800501e-15,
+      "c_mae": -1.734723475976807e-17
+    }
+  },
+  {
+    "task_id": "quality__restart1__001",
+    "reference": {
+      "study": "existing",
+      "scenario": "systematic_heterogeneity",
+      "rep": "1",
+      "seed": "62010001",
+      "model": "M3",
+      "data_checksum": "d7dbd56e44f72c435a5044e5e8b2a24bce2deaabbb5f06b476fd819f788f3bb6"
+    },
+    "metrics": {
+      "global_ari": 0.6311251759839527,
+      "source_ari": 0.7913402504675264,
+      "converged": true,
+      "iterations": 52,
+      "test_pll": -2.695860777711586,
+      "c_mae": 0.1028832873366296,
+      "source_sskl": 1.3158220697360834
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.6311251759839527,
+      "source_ari": 0.7913402504675264,
+      "converged": true,
+      "iterations": 52,
+      "test_pll": -2.6959194972608946,
+      "c_mae": 0.10291852770166236,
+      "source_sskl": 1.3158220697360834
+    },
+    "finalization": {
+      "sweeps": 5,
+      "allocation_residual": 9.952862547113472e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 0.001383487049792187,
+      "max_qZ_change": 0.005468499225558476,
+      "max_C_change": 0.0002662506234271944,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": true,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": -4.238712813942058e-05,
+      "c_mae": 9.55748501944853e-06
+    }
+  },
+  {
+    "task_id": "quality__restart1__002",
+    "reference": {
+      "study": "existing",
+      "scenario": "systematic_heterogeneity",
+      "rep": "2",
+      "seed": "62010002",
+      "model": "M3",
+      "data_checksum": "18c3715cf761672d04d0b0e545c8e04c06037a97f7f275e83891e023d6d7f1d8"
+    },
+    "metrics": {
+      "global_ari": 0.7627029200381968,
+      "source_ari": 0.9697228682366706,
+      "converged": true,
+      "iterations": 82,
+      "test_pll": -2.67600134311824,
+      "c_mae": 0.06820429303851089,
+      "source_sskl": 0.8974327562402529
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.7627029200381968,
+      "source_ari": 0.9697228682366706,
+      "converged": true,
+      "iterations": 82,
+      "test_pll": -2.675969194087724,
+      "c_mae": 0.06820983444870594,
+      "source_sskl": 0.8974327562402529
+    },
+    "finalization": {
+      "sweeps": 4,
+      "allocation_residual": 5.8529019438147145e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 0.0004537067113663529,
+      "max_qZ_change": 0.003494512429745855,
+      "max_C_change": 0.00014364156860402488,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": true,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": -0.0005213450313021895,
+      "c_mae": 0.00012068019137249919
+    }
+  },
+  {
+    "task_id": "quality__restart1__003",
+    "reference": {
+      "study": "existing",
+      "scenario": "systematic_heterogeneity",
+      "rep": "3",
+      "seed": "62010003",
+      "model": "M3",
+      "data_checksum": "4563d3a1c90d617d1316b188e9f935927c681c8a3aa39cc9f112597ff5324057"
+    },
+    "metrics": {
+      "global_ari": 0.8404654607534238,
+      "source_ari": 0.9771023488254433,
+      "converged": true,
+      "iterations": 53,
+      "test_pll": -2.746106457720432,
+      "c_mae": 0.07006747540259614,
+      "source_sskl": 0.7419975866735927
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.8404654607534238,
+      "source_ari": 0.9771023488254433,
+      "converged": true,
+      "iterations": 53,
+      "test_pll": -2.746086075523568,
+      "c_mae": 0.07007168274578207,
+      "source_sskl": 0.7419975866735927
+    },
+    "finalization": {
+      "sweeps": 2,
+      "allocation_residual": 7.748376875821306e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 7.794152132623022e-05,
+      "max_qZ_change": 0.0016060073886327575,
+      "max_C_change": 6.701936603736858e-05,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": true,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": -9.348304979894806e-06,
+      "c_mae": 7.096517878057984e-06
+    }
+  },
+  {
+    "task_id": "quality__restart1__004",
+    "reference": {
+      "study": "existing",
+      "scenario": "systematic_heterogeneity",
+      "rep": "4",
+      "seed": "62010004",
+      "model": "M3",
+      "data_checksum": "baf8d7a37c9ce8567fd749ced2150f90c73a36ea1fff35dc7bc708959cefd44c"
+    },
+    "metrics": {
+      "global_ari": 0.6262595879079561,
+      "source_ari": 0.9594282632012856,
+      "converged": true,
+      "iterations": 58,
+      "test_pll": -2.6631376147840786,
+      "c_mae": 0.07626684519497313,
+      "source_sskl": 0.5989248857808356
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.6262595879079561,
+      "source_ari": 0.9594282632012856,
+      "converged": true,
+      "iterations": 58,
+      "test_pll": -2.663123598033611,
+      "c_mae": 0.07626944713895009,
+      "source_sskl": 0.5989248857808356
+    },
+    "finalization": {
+      "sweeps": 3,
+      "allocation_residual": 5.8515043197648886e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 0.0003449774175049436,
+      "max_qZ_change": 0.00047606467783178896,
+      "max_C_change": 3.0445856467664623e-05,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": true,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0025516706513688536,
+      "source_ari": 0.010678345751287788,
+      "test_pll": -0.022835383505305007,
+      "c_mae": 0.0010921593571747018
+    }
+  },
+  {
+    "task_id": "quality__restart1__005",
+    "reference": {
+      "study": "existing",
+      "scenario": "systematic_heterogeneity",
+      "rep": "5",
+      "seed": "62010005",
+      "model": "M3",
+      "data_checksum": "cb9fd29c9e18237f41d2b7c30b52b3ad9c8f74386af5822976373d2e16be4163"
+    },
+    "metrics": {
+      "global_ari": 0.8383786299095745,
+      "source_ari": 1.0,
+      "converged": true,
+      "iterations": 66,
+      "test_pll": -2.7181359983547875,
+      "c_mae": 0.04979347741127301,
+      "source_sskl": 0.5702992435599445
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.8383786299095745,
+      "source_ari": 1.0,
+      "converged": true,
+      "iterations": 66,
+      "test_pll": -2.7181072214840634,
+      "c_mae": 0.049794754174670025,
+      "source_sskl": 0.5702992435599445
+    },
+    "finalization": {
+      "sweeps": 2,
+      "allocation_residual": 6.452814824342568e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 6.590094740316355e-05,
+      "max_qZ_change": 0.0006803042824262695,
+      "max_C_change": 2.7171535383063716e-05,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": true,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": -0.0003417043608675563,
+      "c_mae": -5.9248329908792585e-05
+    }
+  },
+  {
+    "task_id": "quality__restart1__006",
+    "reference": {
+      "study": "existing",
+      "scenario": "high_consensus",
+      "rep": "146",
+      "seed": "62000146",
+      "model": "M3",
+      "data_checksum": "a336e60b3bbe101c47e95d8288532fbf184aeff773e936cccc8c614f985d7eb1"
+    },
+    "metrics": {
+      "global_ari": 0.835221356616863,
+      "source_ari": 0.8879772500070746,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.8464671099543177,
+      "c_mae": 0.08069386593978728,
+      "source_sskl": 0.5270332575117146
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.835221356616863,
+      "source_ari": 0.8879772500070746,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.8462963336908906,
+      "c_mae": 0.08069362474990903,
+      "source_sskl": 0.5270332575117146
+    },
+    "finalization": {
+      "sweeps": 1,
+      "allocation_residual": 8.475865878709854e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 7.186988416063578e-06,
+      "max_qZ_change": 8.475865878709854e-05,
+      "max_C_change": 3.346387121516692e-06,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": false,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": -0.0016790864997657806,
+      "source_ari": -0.08110275243058396,
+      "test_pll": -0.04167602114557889,
+      "c_mae": 0.027101753155474514
+    }
+  },
+  {
+    "task_id": "quality__restart1__007",
+    "reference": {
+      "study": "existing",
+      "scenario": "systematic_heterogeneity",
+      "rep": "17",
+      "seed": "62010017",
+      "model": "M3",
+      "data_checksum": "eb43c0dc2acea5b7871fbb449d0d30c0c8209ab82c81ff7e1955deb42f7dbf07"
+    },
+    "metrics": {
+      "global_ari": 0.550682802264905,
+      "source_ari": 0.8614240908577839,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.892028352587016,
+      "c_mae": 0.11050279124161953,
+      "source_sskl": 0.6339782779737362
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.550682802264905,
+      "source_ari": 0.8614240908577839,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.8920016220477276,
+      "c_mae": 0.11050054640251435,
+      "source_sskl": 0.6339782779737362
+    },
+    "finalization": {
+      "sweeps": 3,
+      "allocation_residual": 9.363683423868618e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 0.0007459928866252463,
+      "max_qZ_change": 0.0013537777403745954,
+      "max_C_change": 6.878070560675797e-05,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": false,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": -0.00048136696733891426,
+      "c_mae": 3.2068698471957036e-05
+    }
+  },
+  {
+    "task_id": "quality__restart1__008",
+    "reference": {
+      "study": "existing",
+      "scenario": "unequal_length_missing",
+      "rep": "193",
+      "seed": "62020193",
+      "model": "M3",
+      "data_checksum": "373301ec7b8a81676a2c1f76909c48f43ded8f3e5554bec55a033e12d37cb5ac"
+    },
+    "metrics": {
+      "global_ari": 0.5080625963188954,
+      "source_ari": 0.9342827748343334,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -3.007141890087361,
+      "c_mae": 0.08425869156420313,
+      "source_sskl": 0.9220164014794604
+    },
+    "refreshed_metrics": {
+      "global_ari": 0.5080625963188954,
+      "source_ari": 0.9342827748343334,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -3.0070907301365333,
+      "c_mae": 0.0842586331298491,
+      "source_sskl": 0.9220164014794604
+    },
+    "finalization": {
+      "sweeps": 1,
+      "allocation_residual": 1.8463191153283987e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 3.844617876856693e-06,
+      "max_qZ_change": 1.8463191153283987e-05,
+      "max_C_change": 1.1533052077794537e-06,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": false,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.009844008045745367,
+      "test_pll": 0.0022111824776600564,
+      "c_mae": -2.0051651324487496e-05
+    }
+  },
+  {
+    "task_id": "quality__restart1__009",
+    "reference": {
+      "study": "truth",
+      "scenario": "T0",
+      "rep": "18",
+      "seed": "64000018",
+      "model": "M3",
+      "data_checksum": "4bfe9d265630c585781806bbfc5a0f7e9c92f1b1a53616061528bf8305d03d3e"
+    },
+    "metrics": {
+      "global_ari": 1.0,
+      "source_ari": 0.8811089059786653,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.8056339449627514,
+      "c_mae": 0.08336880950760245,
+      "source_sskl": 1.6413877389982026
+    },
+    "refreshed_metrics": {
+      "global_ari": 1.0,
+      "source_ari": 0.8811089059786653,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.805610963681381,
+      "c_mae": 0.08336880551379203,
+      "source_sskl": 1.6413877389982026
+    },
+    "finalization": {
+      "sweeps": 2,
+      "allocation_residual": 4.228313144928608e-06,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 2.406500931861899e-08,
+      "max_qZ_change": 0.00024127155170194925,
+      "max_C_change": 8.619298159262545e-06,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": false,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": 0.0007682037937186692,
+      "c_mae": -2.693614732651728e-08
+    }
+  },
+  {
+    "task_id": "quality__restart1__010",
+    "reference": {
+      "study": "truth",
+      "scenario": "T0",
+      "rep": "142",
+      "seed": "64000142",
+      "model": "M3",
+      "data_checksum": "bedbc6bcb03d8732197f15e7aa3807901b61ffe768381f0204b22d8a20784eb4"
+    },
+    "metrics": {
+      "global_ari": 1.0,
+      "source_ari": 0.9790160099606353,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.8103649210985346,
+      "c_mae": 0.02779823895420646,
+      "source_sskl": 1.259109501849132
+    },
+    "refreshed_metrics": {
+      "global_ari": 1.0,
+      "source_ari": 0.9790160099606353,
+      "converged": false,
+      "iterations": 150,
+      "test_pll": -2.8103284939340187,
+      "c_mae": 0.027798549114124,
+      "source_sskl": 1.259109501849132
+    },
+    "finalization": {
+      "sweeps": 2,
+      "allocation_residual": 1.524380476020451e-05,
+      "allocation_tolerance_met": true,
+      "max_qG_change": 3.47638497544267e-07,
+      "max_qZ_change": 0.0001373438730881693,
+      "max_C_change": 5.021211723521546e-06,
+      "global_label_changes": 0,
+      "source_label_changes": 0,
+      "parent_hash_unchanged": true,
+      "original_outer_stopping_status": false,
+      "old_iteration_trace_retained_as_history_only": true,
+      "scope": "one same-budget local pass then allocation sweeps; no stationarity or global-optimum claim"
+    },
+    "archive_reproduction_delta": {
+      "global_ari": 0.0,
+      "source_ari": 0.0,
+      "test_pll": 0.002837730045479603,
+      "c_mae": 2.8346234979815393e-05
+    }
+  }
+]

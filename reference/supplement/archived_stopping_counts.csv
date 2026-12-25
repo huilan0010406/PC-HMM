@@ -1,0 +1,15 @@
+study,scenario,method_or_fit,valid,criterion_met,source_sskl_evaluable
+main,high_consensus,PC-HMM,300,299,300
+main,high_consensus,BCC-HMM,300,299,300
+main,high_consensus,VBHEM with co-clustering,300,300,294
+main,systematic_heterogeneity,PC-HMM,300,299,300
+main,systematic_heterogeneity,BCC-HMM,300,298,300
+main,systematic_heterogeneity,VBHEM with co-clustering,300,300,298
+main,unequal_length_missing,PC-HMM,300,299,300
+main,unequal_length_missing,BCC-HMM,300,297,300
+main,unequal_length_missing,VBHEM with co-clustering,300,300,286
+dimension,systematic_heterogeneity,K2H2,30,29,
+dimension,systematic_heterogeneity,K3H2,30,29,
+dimension,systematic_heterogeneity,K4H2,30,27,
+dimension,systematic_heterogeneity,K3H1,30,30,
+dimension,systematic_heterogeneity,K3H3,30,27,

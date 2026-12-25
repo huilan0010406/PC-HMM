@@ -1,0 +1,6 @@
+{
+  "file": "AEC_ST_HHMM/model/inference.py",
+  "historical_eye_manifest_sha256": "eeaae1f9694c59b252b7bcd0dc8fcaec0d2aaa2e9f59385d3f3e30d73c2443e5",
+  "current_and_split_1_recovery_sha256": "651d4ec026add85ff3095d8416ba5b609a6a4b340d173244b2af9d063b7ffc02",
+  "scope": "The historical eye manifest records an earlier inference file. The current file was used for the split 1 parent recovery and all ten PC-HMM refits. Before label alignment, the predictive scores, consensus probabilities, correspondence entries and hard labels matched the historical outputs exactly. The MATLAB comparison used rescored archived fits. See docs/VALIDATION.md."
+}

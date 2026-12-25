@@ -1,0 +1,1052 @@
+[
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 4,
+    "seed": 62020004
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 4,
+    "seed": 62020004
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 4,
+    "seed": 62020004
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 5,
+    "seed": 62020005
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 5,
+    "seed": 62020005
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 5,
+    "seed": 62020005
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 6,
+    "seed": 62020006
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 6,
+    "seed": 62020006
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 6,
+    "seed": 62020006
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 7,
+    "seed": 62020007
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 7,
+    "seed": 62020007
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 7,
+    "seed": 62020007
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 8,
+    "seed": 62020008
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 8,
+    "seed": 62020008
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 8,
+    "seed": 62020008
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 9,
+    "seed": 62020009
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 9,
+    "seed": 62020009
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 9,
+    "seed": 62020009
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 10,
+    "seed": 62020010
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 10,
+    "seed": 62020010
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 10,
+    "seed": 62020010
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 11,
+    "seed": 62020011
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 11,
+    "seed": 62020011
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 11,
+    "seed": 62020011
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 12,
+    "seed": 62020012
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 12,
+    "seed": 62020012
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 12,
+    "seed": 62020012
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 13,
+    "seed": 62020013
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 13,
+    "seed": 62020013
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 13,
+    "seed": 62020013
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 14,
+    "seed": 62020014
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 14,
+    "seed": 62020014
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 14,
+    "seed": 62020014
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 15,
+    "seed": 62020015
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 15,
+    "seed": 62020015
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 15,
+    "seed": 62020015
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 16,
+    "seed": 62020016
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 16,
+    "seed": 62020016
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 16,
+    "seed": 62020016
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 17,
+    "seed": 62020017
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 17,
+    "seed": 62020017
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 17,
+    "seed": 62020017
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 18,
+    "seed": 62020018
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 18,
+    "seed": 62020018
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 18,
+    "seed": 62020018
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 19,
+    "seed": 62020019
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 19,
+    "seed": 62020019
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 19,
+    "seed": 62020019
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 20,
+    "seed": 62020020
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 20,
+    "seed": 62020020
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 20,
+    "seed": 62020020
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 21,
+    "seed": 62020021
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 21,
+    "seed": 62020021
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 21,
+    "seed": 62020021
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 22,
+    "seed": 62020022
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 22,
+    "seed": 62020022
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 22,
+    "seed": 62020022
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 23,
+    "seed": 62020023
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 23,
+    "seed": 62020023
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 23,
+    "seed": 62020023
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 24,
+    "seed": 62020024
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 24,
+    "seed": 62020024
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 24,
+    "seed": 62020024
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 25,
+    "seed": 62020025
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 25,
+    "seed": 62020025
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 25,
+    "seed": 62020025
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 26,
+    "seed": 62020026
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 26,
+    "seed": 62020026
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 26,
+    "seed": 62020026
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 27,
+    "seed": 62020027
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 27,
+    "seed": 62020027
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 27,
+    "seed": 62020027
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 28,
+    "seed": 62020028
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 28,
+    "seed": 62020028
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 28,
+    "seed": 62020028
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 29,
+    "seed": 62020029
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 29,
+    "seed": 62020029
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 29,
+    "seed": 62020029
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 30,
+    "seed": 62020030
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 30,
+    "seed": 62020030
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 30,
+    "seed": 62020030
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 31,
+    "seed": 62020031
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 31,
+    "seed": 62020031
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 31,
+    "seed": 62020031
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 32,
+    "seed": 62020032
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 32,
+    "seed": 62020032
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 32,
+    "seed": 62020032
+  },
+  {
+    "phase": "mnar",
+    "arm": "mcar",
+    "scenario": "unequal_length_missing",
+    "rep": 33,
+    "seed": 62020033
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_moderate",
+    "scenario": "unequal_length_missing",
+    "rep": 33,
+    "seed": 62020033
+  },
+  {
+    "phase": "mnar",
+    "arm": "mnar_strong",
+    "scenario": "unequal_length_missing",
+    "rep": 33,
+    "seed": 62020033
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 4,
+    "seed": 62010004
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 4,
+    "seed": 62010004
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 4,
+    "seed": 62010004
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 5,
+    "seed": 62010005
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 5,
+    "seed": 62010005
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 5,
+    "seed": 62010005
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 6,
+    "seed": 62010006
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 6,
+    "seed": 62010006
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 6,
+    "seed": 62010006
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 7,
+    "seed": 62010007
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 7,
+    "seed": 62010007
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 7,
+    "seed": 62010007
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 8,
+    "seed": 62010008
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 8,
+    "seed": 62010008
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 8,
+    "seed": 62010008
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 9,
+    "seed": 62010009
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 9,
+    "seed": 62010009
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 9,
+    "seed": 62010009
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 10,
+    "seed": 62010010
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 10,
+    "seed": 62010010
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 10,
+    "seed": 62010010
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 11,
+    "seed": 62010011
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 11,
+    "seed": 62010011
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 11,
+    "seed": 62010011
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 12,
+    "seed": 62010012
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 12,
+    "seed": 62010012
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 12,
+    "seed": 62010012
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 13,
+    "seed": 62010013
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 13,
+    "seed": 62010013
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 13,
+    "seed": 62010013
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 14,
+    "seed": 62010014
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 14,
+    "seed": 62010014
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 14,
+    "seed": 62010014
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 15,
+    "seed": 62010015
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 15,
+    "seed": 62010015
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 15,
+    "seed": 62010015
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 16,
+    "seed": 62010016
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 16,
+    "seed": 62010016
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 16,
+    "seed": 62010016
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 17,
+    "seed": 62010017
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 17,
+    "seed": 62010017
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 17,
+    "seed": 62010017
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 18,
+    "seed": 62010018
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 18,
+    "seed": 62010018
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 18,
+    "seed": 62010018
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 19,
+    "seed": 62010019
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 19,
+    "seed": 62010019
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 19,
+    "seed": 62010019
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 20,
+    "seed": 62010020
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 20,
+    "seed": 62010020
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 20,
+    "seed": 62010020
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 21,
+    "seed": 62010021
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 21,
+    "seed": 62010021
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 21,
+    "seed": 62010021
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 22,
+    "seed": 62010022
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 22,
+    "seed": 62010022
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 22,
+    "seed": 62010022
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa8",
+    "scenario": "systematic_heterogeneity",
+    "rep": 23,
+    "seed": 62010023
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa2",
+    "scenario": "systematic_heterogeneity",
+    "rep": 23,
+    "seed": 62010023
+  },
+  {
+    "phase": "prior",
+    "arm": "kappa32",
+    "scenario": "systematic_heterogeneity",
+    "rep": 23,
+    "seed": 62010023
+  }
+]

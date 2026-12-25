@@ -1,0 +1,35 @@
+{
+  "scope": "Prespecified analysis plan, recorded before inspecting any new fit result",
+  "primary_endpoints": {
+    "quality": "changes in q(G), hard labels, C, and child LPD after fixed-parent finalization; original-seed reproduction and between-initialization sensitivity reported separately",
+    "prior": "paired consensus ARI difference versus archived same-dataset default M3",
+    "hierarchy": "paired child LPD difference versus archived same-dataset default M3",
+    "missing": "consensus ARI among the same complete subject cohort",
+    "signals": "paired consensus ARI: both-minus-emission-only and both-minus-transition-only",
+    "timing": "complete fitting seconds, excluding process startup and data generation"
+  },
+  "secondary_endpoints": [
+    "source ARI",
+    "child LPD per observed test observation",
+    "aligned C MAE",
+    "stopping status"
+  ],
+  "intervals": "20000 paired bootstrap samples for mean differences; MCSE is sample SD of paired differences divided by sqrt(n)",
+  "inference_scope": "Small supplementary sensitivity and mechanism studies. No confirmatory multiple-testing claims or p-value based selection. Wide intervals are retained and limit conclusions.",
+  "failure_policy": "Retain all failures and nonconverged fits. Display paired evaluable denominators and errors. Nonconverged valid fits remain in primary summaries.",
+  "missingness_caveat": "Source ARI and child LPD condition on observed training cells, whose composition changes under masks; only consensus ARI uses an identical subject cohort throughout.",
+  "state_scope": "The signal generator controls source-group parent emissions and Markov transitions. Child deviations remain present. Common parent initial law and stationary occupancy prevent parent initial/marginal-occupancy confounding.",
+  "stop_policy": "Fixed task list and sample sizes. Do not add or replace runs because their scientific results are favorable or unfavorable. Execution faults require an explicit audit record.",
+  "publication_policy": "No manuscript or submission snapshot is edited by the experiment runner. Original scientific outputs are not replaced automatically.",
+  "missingness_secondary_analysis_registered_during_hierarchy": {
+    "before_missing_fits": true,
+    "reason": "Use identical test subjects, sources and observations when comparing masks, so changes in prediction do not reflect the changing observed-cell population.",
+    "endpoint": "Gaussian parent-mixture LPD across all independently generated test cells, weights q(G) E[C]. Different from observed-cell child-posterior LPD.",
+    "contrasts": [
+      "mcar40 minus mcar20",
+      "source40 minus mcar40",
+      "mnar40 minus mcar40"
+    ],
+    "extra_fits": 0
+  }
+}

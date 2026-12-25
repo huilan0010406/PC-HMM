@@ -1,0 +1,16 @@
+{
+  "archive_families": {
+    "main": "apc_hmm_main_current_m3_refresh_20260916",
+    "nested": "nested_correspondence_ablation_20260908/formal",
+    "dimension": "apc_hmm_dimension_scaling_v2_20260917",
+    "controlled": "m3_correspondence_diagnostic_20261014",
+    "prior": "apc_hmm_submission_n72_300rep_20260820",
+    "missing": "whole_sequence_missingness_tables",
+    "diagnostics": "reviewer_revision_20261211",
+    "supplement": "reviewer_final_202612",
+    "pooling": "R2C4_knownZ_pooling",
+    "joint": "R2C4_two_stage_vs_joint",
+    "eye": "peter_eye_case_submission_20260823/formal/submission"
+  },
+  "behavioral_summary": "Corrected rows from the independent Table 4 audit. No individual records."
+}

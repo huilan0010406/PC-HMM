@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pc-hmm-research"
+version = "0.8.0"
+description = "Partial-consensus hierarchical hidden Markov models for short and incomplete multi-source time series"
+readme = "README.md"
+license = "BSD-3-Clause"
+license-files = ["LICENSE", "NOTICE.md"]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.8"]
+eye = ["pandas>=2.1", "openpyxl>=3.1"]
+native = ["scipy>=1.11"]
+
+[tool.setuptools]
+packages = ["AEC_ST_HHMM", "AEC_ST_HHMM.model", "AEC_ST_HHMM.evaluation", "AEC_ST_HHMM.baselines", "AEC_ST_HHMM.simulation", "AEC_ST_HHMM.real_data"]

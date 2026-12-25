@@ -1,0 +1,45 @@
+group,metric,n,delta_mean,mcse,ci95_low,ci95_high,comparison
+hierarchy/shared_group_hmm,global_ari,20,-0.008316183312714765,0.024892074603637123,-0.05607593546008576,0.03987743824574505,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+hierarchy/shared_group_hmm,source_ari,20,0.0006200554420139837,0.008145825056338646,-0.014294954036727304,0.01664445695345181,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+hierarchy/shared_group_hmm,test_pll,20,-0.10546274653675469,0.005841374238759404,-0.11672785079034939,-0.09434747601656886,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+hierarchy/shared_group_hmm,c_mae,20,-0.00600932149694155,0.003638020418790769,-0.013165057205807752,0.0006582433553680885,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/mcar20,global_ari,10,-0.14186787685961194,0.023246830392789332,-0.18644465883592784,-0.10000745910849497,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/mcar20,source_ari,10,-0.008523051471923481,0.01012778099334721,-0.028001433382110398,0.008734536875640242,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/mcar20,test_pll,10,-0.012026197010690475,0.00855199977522212,-0.028155921560449777,0.003518023580253495,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/mcar20,c_mae,10,0.006430636493548093,0.003057992730022744,0.0004961194620550292,0.011864510643638306,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/mcar40,global_ari,10,-0.26684153664647026,0.04976031076258891,-0.3577821138420323,-0.17546306529254752,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/mcar40,source_ari,10,-0.01741367636221889,0.009701348300180981,-0.03659215293796162,-0.00047014395628020505,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/mcar40,test_pll,10,-0.021677882665513737,0.014365163917374055,-0.04782340717409097,0.005671750351182103,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/mcar40,c_mae,10,0.02142795368717527,0.005536736500764324,0.01145257058075824,0.03208251791096642,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/mnar40,global_ari,10,-0.3634968989050895,0.04771435944549357,-0.4542009591155344,-0.2775196375972434,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/mnar40,source_ari,10,-0.02385622016768093,0.018776757476108727,-0.062029165541852324,0.0075817846130203925,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/mnar40,test_pll,10,-0.07497913179907037,0.01567625032842636,-0.10511853211376389,-0.047017701317224964,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/mnar40,c_mae,10,0.04750206134341554,0.016512517791344248,0.02490037530832851,0.08261635659553035,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/source40,global_ari,10,-0.41537229802325665,0.03009703908267571,-0.47175826259276893,-0.35987296738155317,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/source40,source_ari,10,-0.03476931728457698,0.01561240770396104,-0.06396668186119608,-0.0058273524778877026,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/source40,test_pll,10,-0.030229270789999242,0.013388438201531586,-0.0545303058423093,-0.004963313540080982,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+missing/source40,c_mae,10,0.027583370743898366,0.00682408945098693,0.014989572532146707,0.04021910985651729,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/concentration2,global_ari,10,-0.029362867870437098,0.02346273011151923,-0.07488932987156746,0.012304260278168633,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/concentration2,source_ari,10,0.0009973673613999478,0.0017164813606446484,-0.0019256392715783389,0.004043713608097443,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/concentration2,test_pll,10,-0.00010233418408902572,4.0921080467687957e-05,-0.00018505773091777146,-3.498013435091932e-05,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/concentration2,c_mae,10,0.007985207000760091,0.002905436909372497,0.0032562383230460216,0.013901462735028559,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/concentration8,global_ari,10,0.012800398803094627,0.014878548609085501,-0.016166316953766836,0.03902594866387278,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/concentration8,source_ari,10,0.0008179458118831695,0.0018036479849466403,-0.0023773606162305395,0.003957170304199309,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/concentration8,test_pll,10,6.092231975314277e-05,4.012936322651177e-05,-1.349283081633068e-05,0.00013586320775585192,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/concentration8,c_mae,10,-0.009844612518193541,0.0016964016947524354,-0.013176724670165596,-0.006874454633049147,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/kappa16,global_ari,10,-0.03608932369550156,0.02737554711892585,-0.09490775183336582,0.0066747421432507,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/kappa16,source_ari,10,0.00015849608815645677,0.004970556533106278,-0.008633448473962637,0.009617116293460766,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/kappa16,test_pll,10,-0.016318240511116678,0.003051072718173582,-0.022399213322749193,-0.01101272111057865,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/kappa16,c_mae,10,0.0011394389706035507,0.001146881100490785,-0.0007645197090704235,0.003445651472242188,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/kappa4,global_ari,10,-0.03052154115959128,0.020077461023026513,-0.07132896569847005,0.0016426259483642393,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/kappa4,source_ari,10,-0.03097499215470626,0.014137746077643669,-0.059839979760607134,-0.007516336662226708,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/kappa4,test_pll,10,0.009338851364884482,0.00252603732100046,0.004735784780826388,0.014132965379978372,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+prior/kappa4,c_mae,10,0.0065661028950696875,0.004064158413259218,0.0005913147916546045,0.015062253189744476,variant minus archived matched M3 baseline; missing source/LPD populations differ by coverage
+signals/both-minus-emission_only,global_ari,20,0.012648779258623427,0.012090562112789595,-0.007190602434398795,0.03873490595737767,paired common-initial-law signal DGP
+signals/both-minus-emission_only,source_ari,20,-0.010845046481295422,0.0051445056063999205,-0.021256694318860056,-0.0016441077454229529,paired common-initial-law signal DGP
+signals/both-minus-emission_only,test_pll,20,0.0003924583975265739,0.004311419597535029,-0.007728450230776521,0.008705978788883148,paired common-initial-law signal DGP
+signals/both-minus-emission_only,c_mae,20,-0.001363558872951144,0.0009092007404499269,-0.003150181966249938,0.00029390499578800197,paired common-initial-law signal DGP
+signals/both-minus-transition_only,global_ari,20,0.6913619374399641,0.022074726106895943,0.6492078707294747,0.7339153485542201,paired common-initial-law signal DGP
+signals/both-minus-transition_only,source_ari,20,0.9484969535047775,0.00811213416505026,0.9326746455162974,0.9635803186625431,paired common-initial-law signal DGP
+signals/both-minus-transition_only,test_pll,20,0.018593360892261757,0.0032947404360402655,0.01216822650111563,0.024772830103134667,paired common-initial-law signal DGP
+signals/both-minus-transition_only,c_mae,20,-0.22042645736014105,0.016314938395337455,-0.2517164385049841,-0.1895158403025589,paired common-initial-law signal DGP
