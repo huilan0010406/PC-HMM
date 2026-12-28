@@ -90,11 +90,17 @@ def run(data, formal, permutations=20000):
             return np.average(outcome,weights=v)*factor, np.average(outcome,weights=1-v)*factor
         se,sf = soft(mean_weight)
         deltas = [a-b for a,b in (soft(v) for v in w.T)]
+        split_labels = w.T >= .5
+        require(all(mask.any() and (~mask).any() for mask in split_labels), "Empty split group")
+        hard = [(outcome[mask].mean() - outcome[~mask].mean())*factor for mask in split_labels]
         out.append(dict(field=field,focused_mean=f.mean()*factor,focused_sd=f.std(ddof=1)*factor,
                         exploratory_mean=e.mean()*factor,exploratory_sd=e.std(ddof=1)*factor,
                         difference=(e.mean()-f.mean())*factor,cohen_d=d,ci_low=low,ci_high=high,
                         permutations=permutations,unadjusted_p=p,soft_exploratory=se,soft_focused=sf,
                         soft_difference=se-sf,consistent_soft_splits=sum(int(x*d>0) for x in deltas),
+                        consistent_hard_splits=sum(int(x*d>0) for x in hard),
+                        absolute_relative_change_pct=100*abs(abs((se-sf)/((e.mean()-f.mean())*factor))-1),
+                        **{f"hard_split_{i+1:02d}": x for i,x in enumerate(hard)},
                         **{f"split_{i+1:02d}": x for i,x in enumerate(deltas)}))
     for row, adjusted in zip(out,holm([r["unadjusted_p"] for r in out])):
         row["holm_p"] = adjusted

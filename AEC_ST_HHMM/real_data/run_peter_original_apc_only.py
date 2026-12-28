@@ -244,7 +244,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--local-variational-iterations", type=int, default=2)
     parser.add_argument("--min-covar", type=float, default=1e-4)
     parser.add_argument("--verbose", action="store_true")
-    parser.add_argument("--save-parents", action="store_true", help="Private local Figure 6 input")
+    parser.add_argument("--save-parents", action="store_true", help="Private parent HMM export for the gaze illustration")
     return parser
 
 

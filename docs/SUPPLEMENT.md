@@ -77,3 +77,11 @@ python studies/joint/summaries.py
 ```
 
 These scripts reconstruct the upstream synthetic data and refer to archived joint M3 rows by scenario and replicate. They do not require the authors' historical binary checkpoints. The native MAT files are needed for the second stage. Preserve the complete first-stage output until validation finishes. These external fit steps have not been rerun as part of packaging.
+
+## Archived checks
+
+Run `python reproduce.py --verify --full` for the [complete map](REPRODUCIBILITY.md). Table S4 reports means and sample SDs across 30 datasets per arm, using 90 records. Table S5 uses 40 fits and the same 288-cell test grid for all four conditions of each replicate. Its paired contrasts use seed 20261212. The separate signal and prior contrasts follow the archived draw order with seed 20261211. Both use 20,000 paired resamples.
+
+For Table S6, first difference the procedures within each dataset, then take the median SSKL difference and mean LPD difference. The known-label comparison uses overall child results across lengths 10, 35 and 100. The two-stage comparison uses parent SSKL. Each study uses 20,000 paired resamples, with seeds 2026122204 and 271828 respectively. For Table S7, median times use three independent runs per setting and method, with dataset seeds 76000001–76000003. Replaying these records describes historical runtimes.
+
+The child-prior grid uses seeds 62010004–62010023. The correspondence-row concentration grid uses 62010001–62010010. Seven training datasets occur in both grids. Simulations in the older `reference/prior/` directory are additional diagnostics. The child-prior comparison in the article uses `reference/supplement/prior/`.

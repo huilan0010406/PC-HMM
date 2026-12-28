@@ -7,8 +7,6 @@ from typing import Any, Dict, Iterable, List, Sequence, Tuple
 import numpy as np
 
 PROTOCOL_ID = "peter-eye-case-v1-20260823"
-ANALYSIS_SEED = 20260825
-BOOTSTRAP_REPLICATES = 200000
 APC_LABEL = "APC-HMM"
 VBHEM_LABEL = "Original MATLAB VBHEM"
 
@@ -54,27 +52,6 @@ def _finite(value: Any) -> bool:
 def _assert_finite(values: Iterable[Any], label: str) -> None:
     if not all(_finite(value) for value in values):
         raise ValueError("non-finite numeric value in {}".format(label))
-
-
-def _bootstrap_mean_ci(
-    values: np.ndarray,
-    seed: int,
-    replicates: int = BOOTSTRAP_REPLICATES,
-) -> Tuple[float, float]:
-    values = np.asarray(values, dtype=float)
-    _assert_finite(values, "bootstrap input")
-    rng = np.random.RandomState(seed)
-    sample = rng.choice(values, size=(replicates, len(values)), replace=True)
-    means = sample.mean(axis=1)
-    return float(np.percentile(means, 2.5)), float(np.percentile(means, 97.5))
-
-
-def _exact_sign_p(wins: int, losses: int) -> float:
-    n = wins + losses
-    if n == 0:
-        return 1.0
-    tail = sum(math.comb(n, value) for value in range(0, min(wins, losses) + 1))
-    return float(min(1.0, 2.0 * tail / (2.0 ** n)))
 
 
 def _comb2(value: int) -> float:
@@ -423,14 +400,19 @@ def _source_hash_audit(manifest: Dict[str, Any]) -> None:
 
 def _summary_rows(replication_rows: Sequence[Dict[str, Any]]) -> List[Dict[str, Any]]:
     rows: List[Dict[str, Any]] = []
-    for index, endpoint in enumerate(("primary", "secondary")):
+    # Split pairing precedes both summaries. The divisor of the variance is nine.
+    if sorted(int(r["replication"]) for r in replication_rows) != list(range(1, 11)):
+        raise ValueError("Expected one row for each of ten holdout splits")
+    for endpoint in ("primary", "secondary"):
         apc_field = "apc_participant_equal_lpd" if endpoint == "primary" else "apc_pooled_lpd"
         matlab_field = "matlab_participant_equal_lpd" if endpoint == "primary" else "matlab_pooled_lpd"
         difference_field = "primary_difference" if endpoint == "primary" else "secondary_difference"
         apc = np.asarray([row[apc_field] for row in replication_rows], dtype=float)
         matlab = np.asarray([row[matlab_field] for row in replication_rows], dtype=float)
-        difference = np.asarray([row[difference_field] for row in replication_rows], dtype=float)
-        ci_low, ci_high = _bootstrap_mean_ci(difference, ANALYSIS_SEED + index)
+        difference = apc - matlab
+        _assert_finite(difference, endpoint)
+        np.testing.assert_allclose(difference, [float(r[difference_field]) for r in replication_rows],
+                                   rtol=0, atol=1e-12)
         wins = int(np.sum(difference > 0))
         losses = int(np.sum(difference < 0))
         rows.append(
@@ -443,14 +425,12 @@ def _summary_rows(replication_rows: Sequence[Dict[str, Any]]) -> List[Dict[str, 
                 "matlab_vbhem_mean": float(matlab.mean()),
                 "matlab_vbhem_sd": float(matlab.std(ddof=1)),
                 "mean_difference": float(difference.mean()),
-                "ci_low": ci_low,
-                "ci_high": ci_high,
-                "bootstrap_replicates": BOOTSTRAP_REPLICATES,
-                "bootstrap_seed": ANALYSIS_SEED + index,
+                "sd_difference": float(difference.std(ddof=1)),
+                "min_difference": float(difference.min()),
+                "max_difference": float(difference.max()),
                 "apc_wins": wins,
                 "matlab_vbhem_wins": losses,
                 "ties": int(np.sum(difference == 0)),
-                "exact_sign_p": _exact_sign_p(wins, losses),
             }
         )
     return rows

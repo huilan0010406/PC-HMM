@@ -64,3 +64,11 @@ python -m AEC_ST_HHMM.simulation.matlab_emhmm_bridge evaluate --replication-star
 ```
 
 The final estimator is `vbhem_cocluster`. The older VHEM procedure participates in the documented initialization. The included comparator summaries allow numerical checks without the native software. The distribution check did not attempt to rebuild the external toolbox or rerun the full native fitting pipeline.
+
+## Design checks
+
+The unrestricted M3 fits in the main simulations use a single consensus start and ten initial HMM iterations. The eye application uses three consensus starts and five initial HMM iterations. In both applications each outer iteration uses two child updates followed by a final state pass. The preliminary consensus weight is 4 max(0, 1 − n/40) at outer iteration n. The convergence check starts at iteration 40 and requires five consecutive stable iterations. Simulation fits use fixed damping 0.5 and check the undamped proposal. The eye study uses adaptive damping. See [the implementation](../AEC_ST_HHMM/model/variational_inference.py) and [eye configuration](../AEC_ST_HHMM/real_data/run_peter_original_apc_only.py).
+
+[The derived dataset index](../reference/nested/dataset_index.csv) joins 2,100 distinct setting–replication pairs to the shared protocol identifier. Each row gives the normalized training checksum and seed shared by M0–M3. The archived field `fit_seed_checksum` contains the integer seed. The [manifest](../reference/nested/nested_correspondence_manifest.json) holds the common configuration and identifies the varying correspondence restriction. The index adds a lookup without changing the original records.
+
+The five dimension fits per dataset use seed 67000000 plus the replicate number. Minimum consensus mass is the minimum mean posterior membership over groups. Minimum parent-state occupancy uses forward–backward counts under each parent, weighted by the corresponding source memberships, normalized within that parent and minimized over sources, parents and states. The reported values average these minima over 30 datasets.

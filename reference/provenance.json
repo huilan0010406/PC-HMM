@@ -12,5 +12,11 @@
     "joint": "R2C4_two_stage_vs_joint",
     "eye": "peter_eye_case_submission_20260823/formal/submission"
   },
-  "behavioral_summary": "Corrected rows from the independent Table 4 audit. No individual records."
+  "behavioral_summary": "Corrected rows from the independent Table 4 audit. No individual records.",
+  "derived_records": {
+    "nested/dataset_index.csv": "Normalized training hashes and seeds joined to the common protocol ID. One record per study, scenario and replication.",
+    "diagnostics/design_metrics.csv": "Public simulation metrics and matched baseline metrics for the 160 hierarchy, missingness, prior and signal records.",
+    "diagnostics/timing_runs.csv": "Selected non-identifying simulation fields from the 36 timed fits.",
+    "eye/scene_preferences.csv": "Aggregate counts over 120 scenes and TV distances for the two illustrated scenes per split. No fitted parameters or participant records."
+  }
 }

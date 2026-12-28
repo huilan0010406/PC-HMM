@@ -5,7 +5,7 @@ FIELDS = style.FIELDS
 STATES = style.STATES
 COLOURS = style.COLOURS
 INK = style.INK
-RADIUS = np.sqrt(-2 * np.log(.32))
+RADIUS = 2.0  # 1 - exp(-2) of a bivariate normal lies inside this contour.
 ARROW_MIN = .12
 LAYOUTS = {
     "A": {"size": (7.25, 8.35), "x": (.30, 4.30), "w": 2.65, "top": (8.12, 4.22), "photo_inset": .18},
@@ -52,6 +52,14 @@ def badge_offsets(means, width_points, height_points, limit):
     return directions[order]
 
 
+def ellipse_axes(covariance):
+    """Full axis lengths in normalized coordinates and major-axis angle."""
+    eig, basis = np.linalg.eigh((covariance + covariance.T) / 2)
+    w, h = 2 * RADIUS * np.sqrt(eig[::-1])
+    angle = np.degrees(np.arctan2(basis[1, -1], basis[0, -1]))
+    return w, h, angle
+
+
 def draw_photo(ax, photo, model, title, bounds, limit):
     from matplotlib import colors
     from matplotlib.patches import Ellipse, FancyArrowPatch
@@ -62,9 +70,7 @@ def draw_photo(ax, photo, model, title, bounds, limit):
     means = model["means"]
     wp, hp = np.array(bounds[2:]) * 72
     for center, covariance, colour in zip(means, model["covariances"], COLOURS):
-        eig, basis = np.linalg.eigh((covariance + covariance.T) / 2)
-        w, h = 2 * RADIUS * np.sqrt(eig[::-1])
-        angle = np.degrees(np.arctan2(basis[1, -1], basis[0, -1]))
+        w, h, angle = ellipse_axes(covariance)
         ax.add_patch(Ellipse(center, w, h, angle=angle, lw=3.0,
                              facecolor="none", edgecolor="white", zorder=2))
         ax.add_patch(Ellipse(center, w, h, angle=angle, lw=1.5,
@@ -95,12 +101,12 @@ def draw_photo(ax, photo, model, title, bounds, limit):
     return background
 
 
-def draw_correspondence(ax, values, cmap):
+def draw_correspondence(ax, values, cmap, column_labels):
     from matplotlib.patches import Rectangle
 
     ax.set(xlim=(-.5, 1.5), ylim=(1.5, -.5), xticks=(0, 1), yticks=(0, 1))
     ax.set_title("Correspondence", fontsize=10, weight="bold", pad=9)
-    ax.set_xticklabels(("P1", "P2"), fontsize=10)
+    ax.set_xticklabels(column_labels, fontsize=10)
     ax.set_yticklabels(("G1", "G2"), fontsize=10)
     ax.xaxis.tick_top()
     for (i, j), p in np.ndenumerate(values):
@@ -112,7 +118,7 @@ def draw_correspondence(ax, values, cmap):
         spine.set_visible(False)
 
 
-def draw_page(plt, root, cases, kind, footer=None, *, show_filenames=True):
+def draw_page(plt, root, cases, kind, footer=None, *, show_filenames=False):
     from matplotlib.cm import ScalarMappable
     from matplotlib.colors import Normalize
 
@@ -132,9 +138,9 @@ def draw_page(plt, root, cases, kind, footer=None, *, show_filenames=True):
             bounds = photo_bounds(layout, row, col)
             x, y, width, _ = bounds
             panel = "abcd"[2 * row + col]
-            limit = .5 + max(0., -case["image_margin"] + .008)
+            limit = .5  # Preserve the full image frame and clip at its boundary.
             image_artists.append(draw_photo(add_axes(fig, layout, *bounds), photo, model,
-                                           f"({panel}) Parent {col + 1}", bounds, limit))
+                                           f"({panel}) Parent {case['display_ids'][col]}", bounds, limit))
             left = .55 if kind == "A" else .58
             matrix_offset = .72 if kind == "A" else .57
             fig.text(x / fw, (y - .43) / fh, "Initial", fontsize=9.7, weight="bold", va="center")
@@ -146,7 +152,8 @@ def draw_page(plt, root, cases, kind, footer=None, *, show_filenames=True):
                                              .72), model["transition"], cm)
         if kind != "A":
             _, y, _, _ = photo_bounds(layout, row, 0)
-            draw_correspondence(add_axes(fig, layout, 5.83, y + .45, 1.14, .91), case["correspondence"], cm)
+            draw_correspondence(add_axes(fig, layout, 5.83, y + .45, 1.14, .91), case["correspondence"], cm,
+                                case["column_labels"])
     bar = fig.colorbar(ScalarMappable(norm=Normalize(0, 1), cmap=cm),
                        cax=add_axes(fig, layout, 2.67, .23, 2.30, .085), orientation="horizontal")
     bar.set_ticks([0, .5, 1], labels=["0", "0.5", "1"])

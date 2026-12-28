@@ -1,6 +1,6 @@
 """Rebuild the numerical figures from distributed tables. The diagram is typeset in TeX."""
 from __future__ import annotations
-import csv, hashlib, json, math, os
+import argparse, csv, hashlib, json, math, os
 from pathlib import Path
 from typing import Iterable, Sequence
 ROOT = Path(__file__).resolve().parent
@@ -126,9 +126,10 @@ def tukey_box(
     )
 
 
-def save(fig: plt.Figure, stem: str, *, dpi: int = 320) -> Path:
-    FIGURES.mkdir(parents=True, exist_ok=True)
-    output = FIGURES / f"{stem}.pdf"
+def save(fig: plt.Figure, stem: str, *, dpi: int = 320, diagnostic: bool = False) -> Path:
+    folder = FIGURES / "diagnostics" if diagnostic else FIGURES
+    folder.mkdir(parents=True, exist_ok=True)
+    output = folder / f"{stem}.pdf"
     fig.savefig(output, bbox_inches="tight", pad_inches=0.04, dpi=dpi)
     plt.close(fig)
     return output
@@ -148,7 +149,7 @@ def write_plot_data(stem: str, records: Sequence[dict[str, object]]) -> Path:
     return output
 
 
-def figure2_main_distribution() -> Path:
+def main_distribution() -> Path:
     data = rows(MAIN_RAW)
     fig, axes = plt.subplots(1, 3, figsize=(7.25, 3.55), sharey=True)
     all_values = np.asarray([float(item["global_ari"]) for item in data], dtype=float)
@@ -195,10 +196,10 @@ def figure2_main_distribution() -> Path:
                          markersize=5.0, label="Mean"))
     fig.legend(handles=legend, frameon=False, ncol=4, loc="lower center", bbox_to_anchor=(0.5, -0.01))
     fig.subplots_adjust(left=0.09, right=0.995, top=0.92, bottom=0.27, wspace=0.13)
-    return save(fig, "simulation_global_ari_distributions")
+    return save(fig, "simulation_global_ari_distributions", diagnostic=True)
 
 
-def figure4_nested_overview() -> Path:
+def nested_overview() -> Path:
     main_summary = rows(NESTED_SUMMARY)
     truth_summary = rows(TRUTH_SUMMARY)
     truth_pairs = rows(TRUTH_PAIRS)
@@ -319,22 +320,23 @@ def figure4_nested_overview() -> Path:
     x = np.arange(len(model_keys), dtype=float)
     xlabels = ("M0\ncomplete", "M1\nscalar", "M2\ngroup", "M3\nfull")
 
+    # Axes fractions preserve the final direct labels independently of the ARI scale.
     main_styles = (
-        ("high_consensus", "High consensus", BLUE, "o", "-", 0.836),
-        ("systematic_heterogeneity", "Heterogeneity", ORANGE, "s", (0, (5, 2)), 0.692),
-        ("unequal_length_missing", "Unequal/missing", GREEN, "^", (0, (2, 2)), 0.472),
+        ("high_consensus", "High consensus", BLUE, "o", "-", (0.42883415433, 0.87893715199)),
+        ("systematic_heterogeneity", "Heterogeneity", ORANGE, "s", (0, (5, 2)), (0.44760810069, 0.53192028156)),
+        ("unequal_length_missing", "Unequal/missing", GREEN, "^", (0, (2, 2)), (0.41810618498, 0.21588706028)),
     )
     def profile_panel(ax: plt.Axes, profiles: Sequence[tuple], title: str,
                       *, matched_rings: bool = False) -> None:
-        for scenario, label, colour, marker, linestyle, label_y in profiles:
+        for scenario, label, colour, marker, linestyle, position in profiles:
             values = np.asarray([means[(scenario, model)] for model in model_keys])
             ax.plot(x, values, color=colour, marker=marker, linestyle=linestyle,
                     linewidth=1.55, markersize=5.8, markeredgecolor="white",
                     markeredgewidth=0.65, zorder=3)
             # Keep direct labels in the open space above or below each series.
             # The full width is then available for the four model tick labels.
-            ax.text(3.06, label_y, label, color=colour, fontsize=10.0,
-                    ha="right", va="center", zorder=6)
+            ax.text(*position, label, color=colour, fontsize=10.5,
+                    transform=ax.transAxes, ha="left", va="baseline", zorder=6)
             if matched_rings:
                 matched_index = int(scenario[1])
                 ax.scatter(matched_index, values[matched_index], s=104,
@@ -481,7 +483,7 @@ def _draw_distribution_panel(
     ax.tick_params(axis="x", length=0)
 
 
-def figure5_dimension() -> Path:
+def dimension_distribution() -> Path:
     data = rows(DIM_RAW)
     fig, axes = plt.subplots(2, 2, figsize=(7.2, 6.45))
     all_fits = ("K2H2", "K3H2", "K4H2", "K3H1", "K3H3")
@@ -503,10 +505,10 @@ def figure5_dimension() -> Path:
     fig.text(0.5, 0.018, "Fitted dimensions (K,H); pale blue marks the generating dimensions (3,2)",
              ha="center", fontsize=9.0, color=MUTED)
     fig.subplots_adjust(left=0.10, right=0.995, top=0.98, bottom=0.10, hspace=0.40, wspace=0.29)
-    return save(fig, "dimension_misspecification")
+    return save(fig, "dimension_misspecification", diagnostic=True)
 
 
-def figure9_stability() -> Path:
+def partition_stability() -> Path:
     data = rows(PETER_STABILITY)
     specifications = (
         ("PC-HMM, across holdout splits", "APC-HMM within-method cross-mask", BLUE),
@@ -520,7 +522,7 @@ def figure9_stability() -> Path:
             [float(item["ari"]) for item in data if item["comparison"] == comparison],
             dtype=float,
         )
-        if values.size not in {10, 45} or not np.all(np.isfinite(values)):
+        if values.size != (10 if comparison == "same-mask cross-method" else 45) or not np.all(np.isfinite(values)):
             raise ValueError(f"Invalid stability values for {comparison}")
         low, q1, median, q3, high = np.quantile(values, (0, 0.25, 0.5, 0.75, 1))
         ax.hlines(position, low, high, color=colour, lw=1.5, zorder=2)
@@ -543,7 +545,33 @@ def figure9_stability() -> Path:
     return save(fig, "peter_label_stability")
 
 
+@mpl.rc_context()
 def matrix_audit(frame):
+    """Use the supplementary figure's own font and layout settings."""
+    mpl.rcdefaults()
+    mpl.rcParams.update(
+        {
+            "font.family": "sans-serif",
+            "font.sans-serif": ["Helvetica", "Arial", "DejaVu Sans"],
+            "font.size": 13.5,
+            "axes.labelsize": 15.0,
+            "axes.titlesize": 14.5,
+            "xtick.labelsize": 13.5,
+            "ytick.labelsize": 13.5,
+            "legend.fontsize": 13.0,
+            "axes.titlepad": 8.0,
+            "axes.labelpad": 7.0,
+            "pdf.fonttype": 42,
+            "ps.fonttype": 42,
+            "axes.spines.top": False,
+            "axes.spines.right": False,
+            "axes.edgecolor": "#303030",
+            "text.color": "#202020",
+            "axes.labelcolor": "#202020",
+            "xtick.color": "#202020",
+            "ytick.color": "#202020",
+        }
+    )
     sub = sorted((row for row in frame if row["scenario"] == "systematic_heterogeneity"
                   and int(row["rep"]) == 1), key=lambda r: r["model"])
     if [r["model"] for r in sub] != ["M0", "M1", "M2", "M3"]:
@@ -577,11 +605,21 @@ def matrix_audit(frame):
     fig.colorbar(image, cax=color_axis, label="Probability")
     fig.suptitle("Fixed audit case: systematic heterogeneity, replication 1, source 1", fontsize=15.0)
     fig.subplots_adjust(left=0.075, right=0.93, top=0.88, bottom=0.10)
-    save(fig, "nested_correspondence_matrix_audit")
+    FIGURES.mkdir(parents=True, exist_ok=True)
+    output = FIGURES / "nested_correspondence_matrix_audit.pdf"
+    fig.savefig(output, bbox_inches="tight")
+    plt.close(fig)
+    return output
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--diagnostics", action="store_true",
+                        help="Also draw the optional main and dimension distributions")
+    args = parser.parse_args()
     style()
-    for plot in (figure2_main_distribution, figure4_nested_overview, figure5_dimension, figure9_stability):
+    for plot in (nested_overview, partition_stability):
         print(plot())
-    matrix_audit(rows(REF / "nested/results/nested_correspondence_replications.csv"))
-    print(FIGURES / "nested_correspondence_matrix_audit.pdf")
+    print(matrix_audit(rows(REF / "nested/results/nested_correspondence_replications.csv")))
+    if args.diagnostics:
+        for plot in (main_distribution, dimension_distribution):
+            print(plot())

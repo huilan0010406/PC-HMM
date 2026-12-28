@@ -1,59 +1,88 @@
 # PC-HMM
 
-Research implementation for **Partial-Consensus Hierarchical Hidden Markov Models for Short and Incomplete Multi-Source Time Series**.
+## Overview
 
-PC-HMM links a participant's consensus group to source-specific groups through a correspondence matrix. Each observed source supplies a sequence. A child HMM borrows information from a group-level parent HMM. The package contains the hierarchical variational estimator, comparison methods, simulation generators, evaluation functions and the data-analysis scripts used in the revision.
+Software for *Partial-Consensus Hierarchical Hidden Markov Models for Short and Incomplete Multi-Source Time Series*. PC-HMM links a consensus partition to source-specific partitions through correspondence matrices. Group-level hidden Markov models (HMMs) supply priors for individual HMMs.
 
-**Eye-movement verification.** All ten PC-HMM refits reproduced the archived scores, consensus probabilities, correspondence matrices and group labels exactly. For VBHEM with co-clustering, we rescored the saved MATLAB fits. Tables 3 and 4 matched the manuscript at the reported precision. See the [refit results and verification limits](docs/VALIDATION.md#eye-movement-refits) and the [data requirements](docs/EYE.md).
+The [reproduction guide](docs/REPRODUCIBILITY.md) maps every figure, table and appendix to its inputs, commands and validation results. The [model API](docs/RESULTS.md#model-api) retains the historical Python namespace.
 
-## Start here
+## Installation
 
-Use CPython 3.12 and run the following commands from the unpacked directory containing this file. The example and statistical replay need only NumPy. Use a fresh virtual environment for the pinned version.
+Use CPython 3.12. Run the examples at the repository root in a fresh checkout. The first two commands below use a POSIX shell. On Windows, activate the environment with `.venv\Scripts\activate`.
 
 ```sh
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
+```
+
+The estimator and statistical replay require only NumPy. For plots, authorized eye analyses and MATLAB file exchange, also run
+
+```sh
+python -m pip install -r requirements.txt -r requirements-optional.txt
+```
+
+Use `python -m pip install .` to install the computational modules for a separate project. Keep this source tree for the paper analyses.
+
+## Quick start
+
+```sh
 python demo.py
 python reproduce.py --verify
 ```
 
-On Windows activate the environment with `.venv\Scripts\activate`. The example uses 12 synthetic subjects, four sources and a five-iteration cap. A successful run reports a 12 by 3 posterior array and normalized probabilities. It is a check of the program and has no inferential interpretation.
+The example fits a small synthetic model and checks the 12 × 3 posterior array. The second command checks file hashes and recalculates summaries in `outputs/tables/` from the included records. It fits no models.
 
-The default replay verifies 900 matched datasets, 2,700 main-comparison fits, 8,400 nested-model fits and other reported summaries. The 900 main PC-HMM rows overlap with the nested study. See [the result map](docs/RESULTS.md) for exactly what is recalculated. Results go to `outputs/tables/`. No part of this replay fits a model or reads personal data.
+## Reproducing the main results
 
 ```sh
-python -m unittest discover -s AEC_ST_HHMM/tests -t .
 python reproduce.py --verify --full
-python -m pip install -r requirements.txt -r requirements-optional.txt
 python figures.py
 ```
 
-The full replay also runs the archived paired simulation bootstrap routines. It takes longer than the default replay. The figures command draws Figures 2–5 and S1 into `outputs/figures/`. Figure 1 is a manuscript diagram. [Figure 6](docs/EYE.md) needs separately authorized images and fitted parameters. Decimal displays in a figure can differ from differences computed on unrounded values.
+Full replay includes the paired simulation bootstrap analyses. The graphics command produces Figures 2, 3 and S1 in `outputs/figures/` and the Figure 2 data in `outputs/plot_data/`. Figure 1 is a diagram in the article. Figure 4 uses restricted inputs. The optional `python figures.py --diagnostics` adds two distribution plots in a separate directory.
 
-## Choose a task
+To regenerate one training dataset, verify its checksum and fit M3, run
 
-| Goal | Entry point | Required inputs |
-|---|---|---|
-| Use the estimator | [Example](demo.py) and [model API](docs/RESULTS.md#model-api) | Source-by-subject arrays |
-| Restore a particular input and optionally fit a model | [Simulation guide](docs/SIMULATIONS.md) | Synthetic generator and seeds |
-| Understand the exact estimator settings | [Submission protocol](AEC_ST_HHMM/simulation/submission_protocol.py) and [frozen configuration](reference/nested/nested_correspondence_manifest.json) | Included |
-| Reproduce additional simulations | [Supplement guide](docs/SUPPLEMENT.md) | Included for Python methods, external software for native comparisons |
-| Analyze gaze or behavioral data | [Authorized analysis](docs/EYE.md) | Restricted original data and optional comparator |
-| Check scope and provenance | [Validation notes](docs/VALIDATION.md) and [distribution notice](NOTICE.md) | Included |
+```sh
+python refit.py --setting systematic_heterogeneity --rep 1 --model M3 --fit
+```
 
-To install the computational modules for use in another Python project, run `python -m pip install .`. The manuscript scripts and reference tables run from this source tree. Keep the full tree when reproducing the paper. The module name `AEC_ST_HHMM`, the `APCHMMConfig` alias and older method keys are retained for compatibility. PC-HMM is the name used in the paper.
+Run each refit in a fresh checkout or move its previous output to a safe location first. The [simulation protocol](docs/SIMULATIONS.md) describes the full designs and external VBHEM with co-clustering comparisons.
 
-The distribution contains simulation records and selected aggregate summaries. It excludes participant-level records, original eye or behavior files, photographs, fitted checkpoints, journal correspondence and third-party toolbox sources. Keep all locally obtained study inputs and generated outputs outside version control. Do not upload a working copy containing private inputs.
+## Reproducing the supplementary results
 
-## License
+```sh
+python supplement.py plan
+python refit.py --setting T3 --rep 1
+```
 
-The original PC-HMM software is available under the [BSD 3-Clause License](LICENSE). See [NOTICE.md](NOTICE.md) for the scope of the license and the separate terms for external study data, images and software.
+These commands list the time-mask and prior designs and check one control dataset. The [supplementary guide](docs/SUPPLEMENT.md) describes optional refits and external software. The full replay covers Tables S1–S7 and the numerical example in Appendix A.4.
 
-## Citation
+## Eye-movement application
 
-If you use PC-HMM in your research, please cite the manuscript and identify the software version or commit. The [citation file](CITATION.cff) contains the software metadata and preferred manuscript citation.
+Table 3 reports the mean and sample SD of the ten paired LPD differences. Table 4 compares 27 focused and 34 exploratory participants. Public records support split-level calculations, effect-size checks and Holm adjustment. The [eye guide](docs/EYE.md) explains the additional inputs for trial scoring, resampling and refitting.
+
+With authorized data in the layout specified there, the following command redraws Figure 4 from saved parameters. Display labels are local to each scene. The Gaussian ellipses have semi-axes of two standard deviations, with 86.47% probability in two dimensions.
+
+```sh
+python -m analysis.gaze_parents --parameters private/formal/apc/rep_01/parents.npz --images private/eye/images
+```
+
+## Data availability
+
+This repository distributes the estimator, analysis and plotting scripts, simulation records and aggregate eye-study results. Access to individual records and images is subject to the original study conditions. Obtain third-party software separately. Keep all restricted inputs and generated study files outside version control.
+
+## Validation and reproducibility
+
+```sh
+python -m unittest discover -s AEC_ST_HHMM/tests -t .
+```
+
+The [validation record](docs/VALIDATION.md) separates the present replay from the earlier ten authorized PC-HMM refits and rescoring of saved MATLAB fits. Platform, numerical libraries, fonts and JPEG decoders can affect exact numerical or pixel comparisons.
+
+## Citation and license
 
 Hui Lan, Janet H. Hsiao and Antoni B. Chan. *Partial-Consensus Hierarchical Hidden Markov Models for Short and Incomplete Multi-Source Time Series*. Manuscript under revision.
 
-The Python module reports version 0.8.0. For an exact release, record the commit or the SHA-256 of the distributed ZIP.
+Cite the [software](CITATION.cff) and record the commit or version (0.9.0). The original code uses the [BSD 3-Clause License](LICENSE). [NOTICE.md](NOTICE.md) describes external rights and data conditions.

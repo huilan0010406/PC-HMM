@@ -1,8 +1,9 @@
 cff-version: 1.2.0
 message: "If you use PC-HMM, please cite the accompanying manuscript and identify the software version."
 type: software
+repository-code: "https://github.com/huilan0010406/PC-HMM"
 title: "PC-HMM"
-version: "0.8.0"
+version: "0.9.0"
 license: BSD-3-Clause
 authors:
   - name: "PC-HMM Contributors"
