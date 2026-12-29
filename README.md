@@ -29,7 +29,9 @@ python -m pip install -r requirements.txt -r requirements-optional.txt
 python figures.py
 ```
 
-The full replay also runs the archived paired simulation bootstrap routines. It takes longer than the default replay. The figures command draws Figures 2–5 and S1 into `outputs/figures/`. Figure 1 is a manuscript diagram. [Figure 6](docs/EYE.md) needs separately authorized images and fitted parameters. Decimal displays in a figure can differ from differences computed on unrounded values.
+The full replay also runs the archived paired simulation bootstrap routines. It takes longer than the default replay.
+
+Figure 1 is a diagram in the manuscript. `python figures.py` writes plots for Figures 2, 3 and S1 to `outputs/figures/`, along with two additional diagnostic plots. [Figure 4](docs/EYE.md#figure-4) shows the parent HMMs for the vehicle and animal scenes. It requires authorized access to the stimulus images and fitted parameters. Decimal displays in a figure can differ from differences computed on unrounded values.
 
 ## Choose a task
 

@@ -12,7 +12,7 @@ The package targets the revised PC-HMM manuscript and supplementary material. Th
 | Installation and synthetic test | Built and installed the Python distribution offline with an existing build toolchain. Imported the installed package outside the source tree. The small synthetic M3 example and all 110 unit tests passed. |
 | Main analyses | Recomputed the main and nested model summaries and paired simulation bootstrap comparisons at their original budgets. Rechecked the 900 M3 records shared by the main and nested analyses. Recomputed dimension summaries and paired contrasts. |
 | Simulation lineage | Verified input regeneration for replication 1 in systematic heterogeneity and T3. The 216 diagnostic tasks matched their original design. The 150 time-mask and prior tasks are enumerated explicitly. Regenerated all 20 training and label file pairs for the pooling experiments and compared 40 files by SHA-256. |
-| Figures | Redrew Figures 2–5 and S1 using the included data. Confirmed the corrected directions of the four Figure 3 comparisons. The Figure 6 code was tested separately with authorized parameters and images. |
+| Figures | Redrew the plots for Figures 2, 3 and S1 and two additional diagnostic plots using the included data. Confirmed the corrected directions of the four Figure 2 comparisons. The Figure 4 code was tested separately with authorized parameters and images. |
 | Eye analysis | [Refit PC-HMM on all ten holdout splits](VALIDATION.md#eye-movement-refits), rescored the archived MATLAB fits and recomputed the behavioral contrasts using the new probabilities and authorized workbooks. |
 
 The primary checks used CPython 3.12.16 and NumPy 2.3.5. We tested plotting with CPython 3.12.7, NumPy 2.5.0 and Matplotlib 3.11.0. Platform and font differences may affect runtime and figure layout.
@@ -34,7 +34,7 @@ We compared each refit with the archived fit for the same split **before label a
 | Correspondence matrix entries | 4,800 | 0 |
 | Hard group labels | 610 | 0 |
 
-For each split, we compared four CSV files covering scores, group probabilities and labels, correspondence matrices, and iteration histories. All 40 files matched their archived counterparts byte for byte. No label permutation was needed to match a refit to its original. For Figure 6, the parameters of all 240 parent HMMs exported for split 1 also matched the earlier recovery.
+For each split, we compared four CSV files covering scores, group probabilities and labels, correspondence matrices, and iteration histories. All 40 files matched their archived counterparts byte for byte. No label permutation was needed to match a refit to its original. For Figure 4, the parameters of all 240 parent HMMs exported for split 1 also matched the earlier recovery.
 
 ### Results by holdout split
 

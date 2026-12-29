@@ -33,7 +33,7 @@ python eye.py --data private/eye
 python eye.py --data private/eye --fit
 ```
 
-The first command creates the ten holdout masks and a local manifest. The second runs all ten PC-HMM fits. A single fit can be requested using `--fit --split 1`, then run each remaining split separately. The runner refuses to overwrite an existing split. The eye application has K = 2, H = 3 and a maximum of 300 iterations. The first split also exports the parents for Figure 6.
+The first command creates the ten holdout masks and a local manifest. The second runs all ten PC-HMM fits. A single fit can be requested using `--fit --split 1`, then run each remaining split separately. The runner refuses to overwrite an existing split. The eye application has K = 2, H = 3 and a maximum of 300 iterations. The first split also exports the parents for Figure 4.
 
 To include the native MATLAB comparator, install the external prerequisites in [the simulation guide](SIMULATIONS.md) before generating the manifest. Export the held-out tasks and run the same MATLAB wrapper, replacing its simulation input and output directories with `private/formal/matlab_inputs` and `private/formal/matlab_outputs`.
 
@@ -62,10 +62,12 @@ For recognition sensitivity the code reads 14,640 raw trials and matches each tr
 
 The effect is exploratory minus focused divided by the pooled sample standard deviation. Each of the four outcomes uses 20,000 within-group bootstrap resamples, with NumPy seeds 20260900 through 20260903. Two-sided permutations use 20261000 through 20261003, the absolute mean contrast and a tie tolerance of 1e-15. At 20,000 permutations the exceedances were 228, 293, 289 and 400. Applying Holm to the four unrounded (count + 1)/(B + 1) values gives 0.0457977101 for each. The longer streams are separate Monte Carlo checks. The weighted analysis uses each participant's mean probability, its complement and the ten separate fits. Flanker is scaled to percentage units for display.
 
-## Figure 6
+## Figure 4
+
+The plotting module retains its original name, `analysis.figure6`. The example below uses the current manuscript number for the output file.
 
 ```sh
-python -m analysis.figure6 --parameters private/formal/apc/rep_01/parents.npz --images private/eye/images
+python -m analysis.figure6 --parameters private/formal/apc/rep_01/parents.npz --images private/eye/images --output private/figure4.pdf
 ```
 
 The script uses the two stimuli selected in the study. Within each stimulus P1 is ordered by state center and P2 is aligned by Gaussian Bhattacharyya distance. Displayed differences use 100 times the unrounded transition probabilities of P2 minus P1. The colors identify states within a stimulus. Group and state labels may permute under refitting. The illustration was selected using split-wise differences in total variation, so the eight-in-ten comparison is descriptive for this pair. Keep the rendered figure private unless permission for the original photographs permits its use.
